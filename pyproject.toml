@@ -1,0 +1,34 @@
+[project]
+name = "labirynt"
+version = "0.1.0"
+description = "Generator drukowanej gry-notesu o chodzeniu po labiryncie"
+requires-python = ">=3.12"
+dependencies = [
+    "pypdf>=5.1",
+    "playwright>=1.49",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+labirynt-build = "labirynt.pipeline.build:main"
+labirynt-validate = "labirynt.pipeline.validate:main"
+labirynt-play = "labirynt.pipeline.play:main"
+labirynt-balance = "labirynt.pipeline.balance:main"
+labirynt-map = "labirynt.pipeline.map:main"
+labirynt-sprites = "labirynt.pipeline.sprites:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["labirynt*"]
+
+[tool.setuptools.package-data]
+labirynt = ["render/styles/*.css", "art/sprites/*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
