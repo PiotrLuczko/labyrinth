@@ -139,20 +139,8 @@ połóż plik `labirynt/art/sprites/<id>.svg` narysowany w układzie 100×100
 z punktem (0,0) w lewym górnym rogu. Zostanie użyty automatycznie, bez zmian
 w kodzie. Identyfikatory wypisuje `labirynt.pipeline.sprites`.
 
-## Układ kodu
+## Kod
 
-```
-labirynt/
-  rng.py          deterministyczny mulberry32 — źródło całej powtarzalności
-  util.py         zaokrąglanie, zbiory z kolejnością, odmiana liczebników
-  maze/           siatka, generacja korytarzy, zamki i klucze
-  content/        bestiariusz, teksty, rozmieszczanie treści po polach
-  book/           graf widoków, numeracja stron, walidacja, symulator, balans
-  art/            parametryczny rysunek korytarza i sylwetki (SVG)
-  render/         strona → HTML, materiały wstępne, arkusz stylów do druku
-  pipeline/       polecenia CLI, PDF przez Chromium, imposycja 4-up
-```
-
-Kierunek zależności jest jednostronny: `pipeline → render → book → content → maze → rng`.
-Od `book/` w dół nikt nie patrzy na siatkę labiryntu — render i walidator
-pracują na `Book`, czyli dokładnie na tym, co gracz ma w ręku.
+Pakiet `labirynt/` ma zależności w jedną stronę: `pipeline → render → book → content → maze → rng`.
+Od `book/` w dół nikt nie patrzy na siatkę labiryntu: render i walidator pracują na `Book`, czyli dokładnie
+na tym, co gracz ma w ręku.
