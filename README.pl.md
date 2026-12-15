@@ -8,6 +8,8 @@ stron, rysunki korytarza i gotowy PDF do wydruku 4-up na A4.
 
 Wszystko jest deterministyczne — to samo ziarno zawsze daje ten sam egzemplarz.
 
+![Cztery strony książeczki: zasady, wejście do lochu, walka z ghulem i handlarz](docs/images/pages.png)
+
 ## Wymagania
 
 - Python 3.12+

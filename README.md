@@ -8,6 +8,8 @@ The game text is in Polish.
 
 Everything is deterministic: the same seed always gives the same copy.
 
+![Four pages of the booklet: the rules, the dungeon entrance, a fight with a ghoul and a merchant](docs/images/pages.png)
+
 ## Requirements
 
 - Python 3.12+
