@@ -10,6 +10,8 @@ Wszystko jest deterministyczne — to samo ziarno zawsze daje ten sam egzemplarz
 
 ![Cztery strony książeczki: zasady, wejście do lochu, walka z ghulem i handlarz](docs/images/pages.png)
 
+Gotową do druku książeczkę można pobrać z [najnowszego wydania](https://github.com/PiotrLuczko/labyrinth/releases/latest).
+
 ## Wymagania
 
 - Python 3.12+

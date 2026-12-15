@@ -10,6 +10,8 @@ Everything is deterministic: the same seed always gives the same copy.
 
 ![Four pages of the booklet: the rules, the dungeon entrance, a fight with a ghoul and a merchant](docs/images/pages.png)
 
+The booklet ready to print can be downloaded from the [latest release](https://github.com/PiotrLuczko/labyrinth/releases/latest).
+
 ## Requirements
 
 - Python 3.12+
