@@ -1,0 +1,27 @@
+{
+  "seed": 20260806,
+  "maze": {
+    "width": 7,
+    "height": 7,
+    "braidRatio": 0.3
+  },
+  "player": {
+    "_komentarz": "startHp/maxHp dobrane pod to ziarno przez `npm run balance` — cel 72% wygranych",
+    "startHp": 14,
+    "maxHp": 15,
+    "startCoins": 0
+  },
+  "content": {
+    "keys": 3,
+    "monsterRatio": 0.28,
+    "trapRatio": 0.06,
+    "shrines": 3,
+    "treasures": 3,
+    "potions": 3,
+    "gear": 2,
+    "merchants": 2
+  },
+  "numbering": {
+    "minLinkDistance": 5
+  }
+}

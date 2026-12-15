@@ -72,12 +72,6 @@ test-results/
 
 # Project specific
 out/
-book/
-
-# Config files with secrets
-config/*.json
-config/*.yaml
-config/*.yml
 
 # Logs
 *.log
